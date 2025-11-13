@@ -1,0 +1,76 @@
+{
+  "nodes": [
+    {
+      "file": "README.md",
+      "language": "markdown",
+      "dependencies": [],
+      "exports": [],
+      "imports": []
+    },
+    {
+      "file": "app.js",
+      "language": "javascript",
+      "dependencies": [],
+      "exports": [],
+      "imports": []
+    },
+    {
+      "file": "form.html",
+      "language": "html",
+      "dependencies": [],
+      "exports": [],
+      "imports": []
+    },
+    {
+      "file": "index.html",
+      "language": "html",
+      "dependencies": [],
+      "exports": [],
+      "imports": []
+    },
+    {
+      "file": "package.json",
+      "language": "json",
+      "dependencies": [],
+      "exports": [],
+      "imports": []
+    },
+    {
+      "file": "search.html",
+      "language": "html",
+      "dependencies": [],
+      "exports": [],
+      "imports": []
+    },
+    {
+      "file": "static/css/index.css",
+      "language": "css",
+      "dependencies": [],
+      "exports": [],
+      "imports": []
+    },
+    {
+      "file": "static/css/styles.css",
+      "language": "css",
+      "dependencies": [],
+      "exports": [],
+      "imports": []
+    },
+    {
+      "file": "static/js/index.js",
+      "language": "javascript",
+      "dependencies": [],
+      "exports": [],
+      "imports": []
+    },
+    {
+      "file": "static/js/trie.js",
+      "language": "javascript",
+      "dependencies": [],
+      "exports": [],
+      "imports": []
+    }
+  ],
+  "generated_at": "2025-11-13T15:57:11.3994063-05:00",
+  "repo_url": ""
+}
